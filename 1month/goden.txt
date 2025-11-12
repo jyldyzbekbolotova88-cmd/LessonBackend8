@@ -1,0 +1,4 @@
+Асан Асанов ,19
+Касым Касымов ,29
+& C:/Users/j.bekbolotova/AppData/Local/Programs/Python/Python313/python.exe c:/Users/j.bekbolotova/Desktop/Backend8/index12.py,20
+Артур Артуров,25
